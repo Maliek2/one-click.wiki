@@ -11,12 +11,4 @@ updating "default" class declaration block in style tag ("first line")
 applying display:none on ins tag via custom class (.adlinkunit1 in example below)
 So this should work for you ("link ads are shown only on larger screens (say for min-width:800)":
 
-<style type="text/css">
-.adlinkunit1 { display:inline-block;width:728px;height:15px }
-@media ( max-width: 800px) { .adlinkunit1 { display: none; } }
-</style>
-<ins class="adsbygoogle adlinkunit1"
-  data-ad-client="ca-pub-..."
-  data-ad-slot="..."></ins>
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+![FB_IMG_7760917217671752346](https://user-images.githubusercontent.com/104944194/180246037-77fe6be4-7db5-40c1-85b4-1fc164d20c9f.jpg)
